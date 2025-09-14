@@ -1,0 +1,509 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>GreenMitra - Waste Management Solution</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Header -->
+    <header>
+        <div class="container header-content">
+            <div class="logo">
+                <i class="fas fa-leaf"></i>
+                <h1>GreenMitra</h1>
+            </div>
+            
+            <nav>
+                <ul>
+                    <li><a href="#features" class="active">Features</a></li>
+                    <li><a href="#waste-types">Waste Types</a></li>
+                    <li><a href="#flowchart">Process Flow</a></li>
+                    <li><a href="#statistics">Statistics</a></li>
+                    <li><a href="#app-preview">App Preview</a></li>
+                    <li><a href="#contact">Contact</a></li>
+                </ul>
+            </nav>
+            
+            <div class="auth-buttons">
+                <!-- Added AI Assistant button in header -->
+                <button class="btn btn-outline header-ai" id="headerAiBtn">
+                    <i class="fas fa-robot"></i> AI Assistant
+                </button>
+                <button class="btn btn-outline" id="loginBtn">Login</button>
+                <button class="btn btn-primary" id="registerBtn">Register</button>
+            </div>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <div class="container hero-content">
+            <h2>Revolutionizing Waste Management in India</h2>
+            <p>Join the movement towards cleaner cities and sustainable waste management practices with our comprehensive digital solution</p>
+            <button class="btn btn-primary">Download the App</button>
+        </div>
+    </section>
+
+    <!-- Features Section -->
+    <section class="features" id="features">
+        <div class="container">
+            <h2 class="section-title">Key Features</h2>
+            
+            <div class="features-grid">
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <i class="fas fa-graduation-cap"></i>
+                    </div>
+                    <h3>Mandatory Training</h3>
+                    <p>Interactive training modules for citizens on waste segregation, composting, and recycling practices</p>
+                </div>
+                
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <i class="fas fa-trash-alt"></i>
+                    </div>
+                    <h3>Waste Segregation</h3>
+                    <p>Learn proper waste segregation techniques with our detailed guides and visual aids</p>
+                </div>
+                
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <i class="fas fa-map-marker-alt"></i>
+                    </div>
+                    <h3>Facility Locator</h3>
+                    <p>Find nearby waste management facilities, recycling centers, and compost plants</p>
+                </div>
+                
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <i class="fas fa-camera"></i>
+                    </div>
+                    <h3>Photo Reporting</h3>
+                    <p>Report illegal dumping or full bins with geo-tagged photos for quick resolution</p>
+                </div>
+                
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <i class="fas fa-users"></i>
+                    </div>
+                    <h3>Green Champions</h3>
+                    <p>Join the community of Green Champions who monitor and promote proper waste management</p>
+                </div>
+                
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <i class="fas fa-award"></i>
+                    </div>
+                    <h3>Incentive System</h3>
+                    <p>Earn rewards and recognition for proper waste management practices</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Waste Types Section -->
+    <section class="waste-types" id="waste-types">
+        <div class="container">
+            <h2 class="section-title">Proper Waste Segregation</h2>
+            
+            <div class="waste-grid">
+                <div class="waste-card">
+                    <div class="waste-header dry">
+                        <h3>Dry Waste</h3>
+                    </div>
+                    <div class="waste-body">
+                        <p>Recyclable materials that should be kept clean and dry</p>
+                        <ul>
+                            <li>Paper and cardboard</li>
+                            <li>Plastic containers</li>
+                            <li>Glass bottles</li>
+                            <li>Metal cans</li>
+                            <li>Textiles</li>
+                        </ul>
+                    </div>
+                </div>
+                
+                <div class="waste-card">
+                    <div class="waste-header wet">
+                        <h3>Wet Waste</h3>
+                    </div>
+                    <div class="waste-body">
+                        <p>Biodegradable waste that can be composted</p>
+                        <ul>
+                            <li>Food scraps</li>
+                            <li>Vegetable peels</li>
+                            <li>Garden waste</li>
+                            <li>Tea leaves</li>
+                            <li>Eggshells</li>
+                        </ul>
+                    </div>
+                </div>
+                
+                <div class="waste-card">
+                    <div class="waste-header hazardous">
+                        <h3>Hazardous Waste</h3>
+                    </div>
+                    <div class="waste-body">
+                        <p>Potentially dangerous materials requiring special handling</p>
+                        <ul>
+                            <li>Batteries</li>
+                            <li>Medicines</li>
+                            <li>Electronic waste</li>
+                            <li>Chemicals</li>
+                            <li>Fluorescent bulbs</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Flowchart Section -->
+    <section class="flowchart-section" id="flowchart">
+        <div class="container">
+            <h2 class="section-title">Waste Management Process Flow</h2>
+            
+            <div class="flowchart-container">
+                <div class="flowchart">
+                    <div class="flow-step">
+                        <div class="step-number">1</div>
+                        <div class="step-content">
+                            <h3>Waste Generation</h3>
+                            <p>Citizens generate waste at home, workplaces, and public spaces</p>
+                        </div>
+                    </div>
+                    
+                    <div class="step-arrow">
+                        <i class="fas fa-arrow-down"></i>
+                    </div>
+                    
+                    <div class="flow-step">
+                        <div class="step-number">2</div>
+                        <div class="step-content">
+                            <h3>Source Segregation</h3>
+                            <p>Waste is segregated into dry, wet, and hazardous categories at the source</p>
+                        </div>
+                    </div>
+                    
+                    <div class="step-arrow">
+                        <i class="fas fa-arrow-down"></i>
+                    </div>
+                    
+                    <div class="flow-step">
+                        <div class="step-number">3</div>
+                        <div class="step-content">
+                            <h3>Collection</h3>
+                            <p>Waste workers collect segregated waste using separate containers</p>
+                        </div>
+                    </div>
+                    
+                    <div class="step-arrow">
+                        <i class="fas fa-arrow-down"></i>
+                    </div>
+                    
+                    <div class="flow-step">
+                        <div class="step-number">4</div>
+                        <div class="step-content">
+                            <h3>Transportation</h3>
+                            <p>Waste is transported to processing facilities in specialized vehicles</p>
+                        </div>
+                    </div>
+                    
+                    <div class="step-arrow">
+                        <i class="fas fa-arrow-down"></i>
+                    </div>
+                    
+                    <div class="flow-step">
+                        <div class="step-number">5</div>
+                        <div class="step-content">
+                            <h3>Processing</h3>
+                            <p>Waste is processed through recycling, composting, or treatment facilities</p>
+                        </div>
+                    </div>
+                    
+                    <div class="step-arrow">
+                        <i class="fas fa-arrow-down"></i>
+                    </div>
+                    
+                    <div class="flow-step">
+                        <div class="step-number">6</div>
+                        <div class="step-content">
+                            <h3>Disposal</h3>
+                            <p>Residual waste is safely disposed of in engineered landfills</p>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="feedback-form">
+                    <h3>Share Your Opinion on Waste Management</h3>
+                    <p>We value your feedback to improve our waste management processes</p>
+                    
+                    <form id="feedbackForm">
+                        <div class="form-group">
+                            <label for="userName">Name</label>
+                            <input type="text" id="userName" placeholder="Enter your name">
+                        </div>
+                        
+                        <div class="form-group">
+                            <label for="userEmail">Email</label>
+                            <input type="email" id="userEmail" placeholder="Enter your email">
+                        </div>
+                        
+                        <div class="form-group">
+                            <label for="userRole">You are a:</label>
+                            <select id="userRole">
+                                <option value="citizen">Citizen</option>
+                                <option value="worker">Waste Worker</option>
+                                <option value="official">ULB Official</option>
+                                <option value="business">Business Owner</option>
+                                <option value="other">Other</option>
+                            </select>
+                        </div>
+                        
+                        <div class="form-group">
+                            <label for="feedbackCategory">Feedback Category</label>
+                            <select id="feedbackCategory">
+                                <option value="segregation">Waste Segregation</option>
+                                <option value="collection">Waste Collection</option>
+                                <option value="processing">Waste Processing</option>
+                                <option value="disposal">Waste Disposal</option>
+                                <option value="education">Education & Training</option>
+                                <option value="other">Other</option>
+                            </select>
+                        </div>
+                        
+                        <div class="form-group">
+                            <label for="feedbackText">Your Feedback</label>
+                            <textarea id="feedbackText" placeholder="Please share your suggestions or concerns about waste management in your area"></textarea>
+                        </div>
+                        
+                        <div class="form-group">
+                            <label for="feedbackRating">Rate our current waste management system (1-5)</label>
+                            <select id="feedbackRating">
+                                <option value="1">1 - Very Poor</option>
+                                <option value="2">2 - Poor</option>
+                                <option value="3">3 - Average</option>
+                                <option value="4">4 - Good</option>
+                                <option value="5">5 - Excellent</option>
+                            </select>
+                        </div>
+                        
+                        <button type="submit" class="btn btn-primary">Submit Feedback</button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Statistics Section -->
+    <section class="statistics" id="statistics">
+        <div class="container">
+            <h2 class="section-title">Waste Management Statistics</h2>
+            
+            <div class="stats-grid">
+                <div class="stat-card">
+                    <div class="stat-number">72%</div>
+                    <p>Of urban households practice waste segregation</p>
+                </div>
+                
+                <div class="stat-card">
+                    <div class="stat-number">58%</div>
+                    <p>Of wet waste is processed into compost</p>
+                </div>
+                
+                <div class="stat-card">
+                    <div class="stat-number">64%</div>
+                    <p>Of dry waste is recycled properly</p>
+                </div>
+                
+                <div class="stat-card">
+                    <div class="stat-number">83%</div>
+                    <p>Of citizens feel the system has improved</p>
+                </div>
+            </div>
+            
+            <div class="chart-container">
+                <h3>Waste Composition Analysis</h3>
+                <canvas id="wasteChart"></canvas>
+            </div>
+        </div>
+    </section>
+
+    <!-- App Preview Section -->
+    <section class="app-preview" id="app-preview">
+        <div class="container">
+            <h2 class="section-title">App Experience</h2>
+            
+            <div class="preview-content">
+                <div class="preview-text">
+                    <h3>Comprehensive Waste Management Solution</h3>
+                    <p>Our mobile application provides everything you need to participate in India's waste management revolution:</p>
+                    <ul>
+                        <li>Interactive training modules with quizzes and certifications</li>
+                        <li>Waste segregation guides with visual examples</li>
+                        <li>Geo-tagged reporting of waste management issues</li>
+                        <li>Real-time tracking of waste collection vehicles</li>
+                        <li>Directory of local waste management facilities</li>
+                        <li>Green Champion community platform</li>
+                        <li>Incentive and reward system for participation</li>
+                    </ul>
+                    <p>The app is available in multiple regional languages and designed to be accessible to all citizens.</p>
+                    <button class="btn btn-success" style="margin-top: 1rem;">
+                        <i class="fas fa-download"></i> Download Now
+                    </button>
+                </div>
+                
+                <div class="preview-image">
+                    <img src="https://images.unsplash.com/photo-1551650975-87deedd944c3?ixlib=rb-4.0.3" alt="App Preview">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer id="contact">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3>GreenMitra</h3>
+                    <p>Comprehensive waste management solution for ULBs and citizens across India</p>
+                    <div class="social-icons">
+                        <a href="#"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#"><i class="fab fa-twitter"></i></a>
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                        <a href="#"><i class="fab fa-linkedin-in"></i></a>
+                    </div>
+                </div>
+                
+                <div class="footer-section">
+                    <h3>Quick Links</h3>
+                    <ul>
+                        <li><a href="#features">Features</a></li>
+                        <li><a href="#waste-types">Waste Segregation</a></li>
+                        <li><a href="#flowchart">Process Flow</a></li>
+                        <li><a href="#statistics">Statistics</a></li>
+                        <li><a href="#app-preview">App Preview</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-section">
+                    <h3>Contact Us</h3>
+                    <p><i class="fas fa-envelope"></i> info@greenmitra.gov.in</p>
+                    <p><i class="fas fa-phone"></i> 1800-123-4567</p>
+                    <p><i class="fas fa-map-marker-alt"></i> Ministry of Housing and Urban Affairs, New Delhi</p>
+                </div>
+            </div>
+            
+            <div class="copyright">
+                <p>&copy; 2023 GreenMitra - Waste Management Initiative. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Login Modal -->
+    <div id="loginModal" class="modal">
+        <div class="modal-content">
+            <div class="modal-header">
+                <h2>Login to GreenMitra</h2>
+                <span class="close">&times;</span>
+            </div>
+            <form id="loginForm">
+                <div class="form-group">
+                    <label for="email">Email</label>
+                    <input type="email" id="email" placeholder="Enter your email" required>
+                </div>
+                <div class="form-group">
+                    <label for="password">Password</label>
+                    <input type="password" id="password" placeholder="Enter your password" required>
+                </div>
+                <button type="submit" class="btn btn-primary" style="width: 100%;">Login</button>
+            </form>
+            <p style="text-align: center; margin-top: 1rem;">
+                Don't have an account? <a href="#" id="switchToRegister">Register now</a>
+            </p>
+        </div>
+    </div>
+
+    <!-- Register Modal -->
+    <div id="registerModal" class="modal">
+        <div class="modal-content">
+            <div class="modal-header">
+                <h2>Create an Account</h2>
+                <span class="close">&times;</span>
+            </div>
+            <form id="registerForm">
+                <div class="form-group">
+                    <label for="fullName">Full Name</label>
+                    <input type="text" id="fullName" placeholder="Enter your full name" required>
+                </div>
+                <div class="form-group">
+                    <label for="registerEmail">Email</label>
+                    <input type="email" id="registerEmail" placeholder="Enter your email" required>
+                </div>
+                <div class="form-group">
+                    <label for="registerPassword">Password</label>
+                    <input type="password" id="registerPassword" placeholder="Create a password" required>
+                </div>
+                <div class="form-group">
+                    <label for="confirmPassword">Confirm Password</label>
+                    <input type="password" id="confirmPassword" placeholder="Confirm your password" required>
+                </div>
+                <button type="submit" class="btn btn-success" style="width: 100%;">Register</button>
+            </form>
+            <p style="text-align: center; margin-top: 1rem;">
+                Already have an account? <a href="#" id="switchToLogin">Login now</a>
+            </p>
+        </div>
+    </div>
+
+    <!-- AI Assistant Container - Enhanced -->
+    <div class="ai-assistant">
+        <div class="ai-toggle" id="aiToggle">
+            <i class="fas fa-robot"></i>
+        </div>
+        
+        <div class="ai-chat-container" id="aiChatContainer">
+            <div class="ai-chat-header">
+                <h3><i class="fas fa-robot"></i> GreenMitra AI Assistant <span class="ai-status"></span></h3>
+                <button class="ai-close" id="aiClose">
+                    <i class="fas fa-times"></i>
+                </button>
+            </div>
+            
+            <div class="ai-chat-messages" id="aiChatMessages">
+                <div class="message ai-message">
+                    Hi there! 👋 I'm your GreenMitra AI assistant. I can help you with waste management topics, educational technology solutions, and even search for the latest information online. What would you like to know about today?
+                    <div class="message-time">Just now</div>
+                </div>
+            </div>
+            
+            <div class="ai-typing" id="aiTyping">AI is thinking...</div>
+            
+            <div class="ai-suggestions" id="aiSuggestions">
+                <div class="ai-suggestion" data-query="How to compost at home?">How to compost at home?</div>
+                <div class="ai-suggestion" data-query="Latest waste management technologies">Latest waste management technologies</div>
+                <div class="ai-suggestion" data-query="What is the Swachh Bharat Mission?">What is the Swachh Bharat Mission?</div>
+            </div>
+            
+            <div class="ai-chat-input">
+                <input type="text" id="aiInput" placeholder="Ask about waste management or educational technology...">
+                <button class="ai-send" id="aiSend">
+                    <i class="fas fa-paper-plane"></i>
+                </button>
+            </div>
+            
+            <div class="ai-options">
+                <button class="ai-option-btn" id="aiSearchToggle"><i class="fas fa-search"></i> Web Search</button>
+                <button class="ai-option-btn" id="aiClearChat"><i class="fas fa-trash"></i> Clear Chat</button>
+                <button class="ai-option-btn" id="aiFeedback"><i class="fas fa-star"></i> Feedback</button>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
